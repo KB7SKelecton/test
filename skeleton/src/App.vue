@@ -17,6 +17,7 @@ import TheWelcome from './components/TheWelcome.vue';
       <HelloWorld msg="You did it!" />
     </div>
     <p>크ㅏ하하하하</p>
+    <p>하하하ㅏㅏ</p>
   </header>
 
   <main>
